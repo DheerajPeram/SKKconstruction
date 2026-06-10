@@ -4,7 +4,7 @@ function Stats() {
   const stats = [
     {
       number: "10+",
-      label: "Projects Completed",
+      label: "Projects Underway",
       icon: "🏗️"
     },
     {

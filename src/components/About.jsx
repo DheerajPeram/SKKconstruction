@@ -42,7 +42,7 @@ function About() {
 
           <div style={styles.box}>
             <h3>10+ Projects</h3>
-            <p>Completed</p>
+            <p>Ongoing</p>
           </div>
 
           <div style={styles.box}>

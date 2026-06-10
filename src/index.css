@@ -44,3 +44,38 @@ p {
 .card:hover {
   transform: translateY(-5px);
 }
+html,
+body {
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .floating-container {
+    right: 10px !important;
+    bottom: 12px !important;
+    gap: 8px !important;
+  }
+
+  .floating-btn {
+    width: 44px !important;
+    height: 44px !important;
+    font-size: 18px !important;
+  }
+}
+html,
+body {
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+}
